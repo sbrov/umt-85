@@ -84,6 +84,8 @@ nav{grid-column:1/-1;display:none;padding-bottom:8px}.open nav{display:grid}h2{m
 </svg><div id="tip" role="status" hidden></div></div>
 <style>
 .hero{position:relative}
+.hero .lead{max-width:none}
+@media(min-width:900px){.hero .lead{font-size:clamp(14px,1.55vw,19px)}}
 .dusk{opacity:0;animation:dusk 40s ease-in-out infinite}
 .sun{animation:sun 40s ease-in-out infinite}
 .lights{opacity:0;animation:lights 40s ease-in-out infinite;pointer-events:none}
