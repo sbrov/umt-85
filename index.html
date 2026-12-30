@@ -231,7 +231,7 @@ addEventListener('hashchange',hide);addEventListener('resize',hide)})();
 <style>
 .pics{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr));gap:24px 18px;margin-top:22px}
 .pics button{all:unset;cursor:zoom-in;display:block;width:100%}.pics button:focus-visible{outline:3px solid var(--red);outline-offset:3px}
-.pics img{width:100%;aspect-ratio:3/2;object-fit:cover;object-position:50% 20%;background:var(--tint)}.pics span{display:block;font-size:15px;line-height:1.45;margin-top:8px}
+.pics img{width:100%;aspect-ratio:3/2;object-fit:cover;object-position:50% 20%;background:var(--tint)}.pics.album img{aspect-ratio:4/3;object-fit:contain;object-position:center}.pics span{display:block;font-size:15px;line-height:1.45;margin-top:8px}
 dialog{border:0;padding:0;background:#0c1826;color:#fff;max-width:min(96vw,1100px);max-height:94vh}dialog::backdrop{background:#000c}
 dialog img{max-height:72vh;margin:auto;object-fit:contain}dialog p{padding:0 18px;margin:12px 0}
 .ctl{display:flex;gap:8px;padding:0 18px 18px;flex-wrap:wrap}.ctl button{min-height:44px;padding:0 16px;font:500 16px "Golos Text",sans-serif;border:0;border-radius:4px;background:#fff;color:#0b3f86}
@@ -239,6 +239,7 @@ dialog img{max-height:72vh;margin:auto;object-fit:contain}dialog p{padding:0 18p
 <h1>Фототека</h1>
 <p class="lead">Исторические снимки взяты из презентации к 70-летию факультета.</p>
 <h2>Исторические фото</h2><div class="pics" id="hist"></div>
+<h2>Выпускной альбом</h2><div id="album"></div>
 <h2>Встречи выпускников</h2><div id="meet"></div>
 <dialog id="box" aria-label="Просмотр фотографии"><img id="big" alt=""><p id="bigt"></p><div class="ctl"><button id="prev">Назад</button><button id="next">Вперёд</button><button id="shut">Закрыть</button></div></dialog>
 </div></section>
@@ -272,6 +273,7 @@ $('fel').innerHTML=S.fellows.length?`<ul class="list">${[...S.fellows].sort(byNa
 $('mems').innerHTML=S.memories.length?S.memories.map(m=>`<article class="mem"><h3>${esc(m.title||m.author)}</h3><p class="soft">${[m.author,m.source,m.date].filter(Boolean).map(esc).join(', ')}</p>${[].concat(m.text).map(t=>`<p>${esc(t)}</p>`).join('')}</article>`).join(''):'<div class="empty"><p>Первая история ещё не добавлена. Пришлите текст из чата, имя автора и примерную дату.</p></div>';
 const pic=p=>`<button data-i="${S.photos.indexOf(p)}"><img loading="lazy" src="${esc(p.src)}" alt=""${p.top?' style="object-position:top"':''}><span>${esc(p.t)}</span></button>`;
 $('hist').innerHTML=S.photos.filter(p=>p.g==='hist').map(pic).join('');
+$('album').innerHTML=S.album.map(a=>{const l=S.photos.filter(p=>p.g===a.id);return l.length?`<h3 style="margin-top:28px">${esc(a.title)}</h3><div class="pics album">${l.map(pic).join('')}</div>`:''}).join('');
 $('meet').innerHTML=S.meetings.map(m=>`<h3 style="margin-top:28px">${esc(m.title)}</h3><p class="soft">${esc(m.text)}</p><div class="pics">${S.photos.filter(p=>p.g===m.id).map(pic).join('')}</div>`).join('');
 let cur=0;const show=i=>{cur=(i+S.photos.length)%S.photos.length;const p=S.photos[cur];$('big').src=p.src;$('big').alt=p.t;$('bigt').textContent=p.t};
 $('fototeka').addEventListener('click',e=>{const b=e.target.closest('[data-i]');if(b){show(+b.dataset.i);$('box').showModal()}});
