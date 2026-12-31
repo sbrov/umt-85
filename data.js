@@ -88,13 +88,23 @@ window.SITE = {
     { src: "album/intro-1", t: "Обложка альбома «Выпуск 1985 г.»", g: "album-intro" },
     { src: "album/intro-2", t: "История училища", g: "album-intro" },
     { src: "album/group-1", t: "Архипов В. И., Петрухин В. В., Стрижицкий В. Ю.", g: "album-group" },
-    { src: "album/group-2", t: "Ковалёв В. В., Когеванский И. А., Лободинский С. З.", g: "album-group" },
+    { src: "album/group-2", t: "Ковалёв В. В., Кочеванский И. А., Лободинский С. З.", g: "album-group" },
     { src: "album/group-3", t: "Сычёв В. В., Новиков И. В., Ишков И. В.", g: "album-group" },
     { src: "album/group-4", t: "Стахеев В. В., Александров С. Э., Морозов Д. Л.", g: "album-group" },
     { src: "album/group-5", t: "Кунгуров И. А., Григораш А. А., Панкратов В. В.", g: "album-group" },
     { src: "album/group-6", t: "Харитонов К. А., Бровко С. Л., Красногуб А. А.", g: "album-group" },
     { src: "album/group-7", t: "Мартынов Н. К., Белов А. Н., Соколов С. А.", g: "album-group" },
-    { src: "album/group-8", t: "Алипенко Н. Н., Мазур И. В., Дроздов С. В.", g: "album-group" }
+    { src: "album/group-8", t: "Алипенко Н. Н., Мазур И. В., Дроздов С. В.", g: "album-group" },
+    { src: "album/solo-01", t: "Бровко С. Л.", g: "album-solo" },
+    { src: "album/solo-02", t: "Кунгуров И. А.", g: "album-solo" },
+    { src: "album/solo-03", t: "Лободинский С. З.", g: "album-solo" },
+    { src: "album/solo-04", t: "Соколов С. А.", g: "album-solo" },
+    { src: "album/solo-05", t: "Петрухин В. В.", g: "album-solo" },
+    { src: "album/solo-06", t: "Архипов В. И.", g: "album-solo" },
+    { src: "album/solo-07", t: "Стахеев В. В.", g: "album-solo" },
+    { src: "album/solo-08", t: "Викулов В. И.", g: "album-solo" },
+    { src: "album/solo-09", t: "Богатырёв С. Л.", g: "album-solo" },
+    { src: "album/solo-10", t: "Гордеев А. Е.", g: "album-solo" }
   ].map(p => ({ ...p, src: "img/" + p.src + ".jpg" })),
 
   // Преподаватели: { p: файл портрета, n, y: годы жизни, r: чем занимался при нас, t: подробнее }
