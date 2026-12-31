@@ -17,7 +17,8 @@ window.SITE = {
   album: [
     { id: "album-intro", title: "Вводные страницы" },
     { id: "album-group", title: "Общие страницы" },
-    { id: "album-solo", title: "Выпускники" }
+    { id: "album-solo", title: "Выпускники" },
+    { id: "album-memory", title: "Покинули нас" }
   ],
 
   // Встречи выпускников. Фото встречи получают g, равный её id.
@@ -84,7 +85,7 @@ window.SITE = {
     { src: "meet2025/44", t: "Тост у зеркала", g: "meet2025" },
     { src: "meet2025/45", top: true, t: "С памятным знаком и бокалом", g: "meet2025" },
 
-    // Выпускной альбом: файлы в img/album/. Одиночные страницы получают g: "album-solo"
+    // Выпускной альбом: файлы в img/album/. Одиночные страницы получают g: "album-solo", раздел «Покинули нас»: g: "album-memory"
     { src: "album/intro-1", t: "Обложка альбома «Выпуск 1985 г.»", g: "album-intro" },
     { src: "album/intro-2", t: "История училища", g: "album-intro" },
     { src: "album/group-1", t: "Архипов В. И., Петрухин В. В., Стрижицкий В. Ю.", g: "album-group" },
@@ -130,7 +131,17 @@ window.SITE = {
     { src: "album/solo-33", t: "Мартынов Н. К.", g: "album-solo" },
     { src: "album/solo-34", t: "Семенков В. И.", g: "album-solo" },
     { src: "album/solo-35", t: "Харитонов К. А.", g: "album-solo" },
-    { src: "album/solo-36", t: "Москвин А. П.", g: "album-solo" }
+    { src: "album/solo-36", t: "Москвин А. П.", g: "album-solo" },
+    { src: "album/memory-01", t: "Алипенко Н. Н.", g: "album-memory" },
+    { src: "album/memory-02", t: "Ишков И. В.", g: "album-memory" },
+    { src: "album/memory-03", t: "Чаплиц Е. С.", g: "album-memory" },
+    { src: "album/memory-04", t: "Кудрявцев С. С.", g: "album-memory" },
+    { src: "album/memory-05", t: "Денисов Д. В.", g: "album-memory" },
+    { src: "album/memory-06", t: "Морозов Д. Л.", g: "album-memory" },
+    { src: "album/memory-07", t: "Богачёв А. А.", g: "album-memory" },
+    { src: "album/memory-08", t: "Александров С. Э.", g: "album-memory" },
+    { src: "album/memory-09", t: "Васильев Д. Н.", g: "album-memory" },
+    { src: "album/memory-10", t: "Мовчан В. В.", g: "album-memory" }
   ].map(p => ({ ...p, src: "img/" + p.src + ".jpg" })),
 
   // Преподаватели: { p: файл портрета, n, y: годы жизни, r: чем занимался при нас, t: подробнее }
