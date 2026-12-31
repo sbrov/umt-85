@@ -114,7 +114,17 @@ window.SITE = {
     { src: "album/solo-17", t: "Мазур И. В.", g: "album-solo" },
     { src: "album/solo-18", t: "Сычёв В. В.", g: "album-solo" },
     { src: "album/solo-19", t: "Морозов С. В.", g: "album-solo" },
-    { src: "album/solo-20", t: "Панкратов В. В.", g: "album-solo" }
+    { src: "album/solo-20", t: "Панкратов В. В.", g: "album-solo" },
+    { src: "album/solo-21", t: "Григораш А. А.", g: "album-solo" },
+    { src: "album/solo-22", t: "Святков М. Л.", g: "album-solo" },
+    { src: "album/solo-23", t: "Рудаков В. Ю.", g: "album-solo" },
+    { src: "album/solo-24", t: "Родин Д. М.", g: "album-solo" },
+    { src: "album/solo-25", t: "Красногуб А. А.", g: "album-solo" },
+    { src: "album/solo-26", t: "Стародубов А. И.", g: "album-solo" },
+    { src: "album/solo-27", t: "Кочеванский И. А.", g: "album-solo" },
+    { src: "album/solo-28", t: "Плотко О. Г.", g: "album-solo" },
+    { src: "album/solo-29", t: "Ромце Ю. П.", g: "album-solo" },
+    { src: "album/solo-30", t: "Новиков И. В.", g: "album-solo" }
   ].map(p => ({ ...p, src: "img/" + p.src + ".jpg" })),
 
   // Преподаватели: { p: файл портрета, n, y: годы жизни, r: чем занимался при нас, t: подробнее }
