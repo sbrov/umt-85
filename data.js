@@ -92,7 +92,7 @@ window.SITE = {
     { src: "album/group-3", t: "Сычёв В. В., Новиков И. В., Ишков И. В.", g: "album-group" },
     { src: "album/group-4", t: "Стахеев В. В., Александров С. Э., Морозов Д. Л.", g: "album-group" },
     { src: "album/group-5", t: "Кунгуров И. А., Григораш А. А., Панкратов В. В.", g: "album-group" },
-    { src: "album/group-6", t: "Харитонов К. А., Бровко С. Л., Красногуб А. А.", g: "album-group" },
+    { src: "album/group-6", t: "Харитонов К. А., Бровко С. Л., Красночуб А. А.", g: "album-group" },
     { src: "album/group-7", t: "Мартынов Н. К., Белов А. Н., Соколов С. А.", g: "album-group" },
     { src: "album/group-8", t: "Алипенко Н. Н., Мазур И. В., Дроздов С. В.", g: "album-group" },
     { src: "album/solo-01", t: "Бровко С. Л.", g: "album-solo" },
@@ -119,12 +119,18 @@ window.SITE = {
     { src: "album/solo-22", t: "Святков М. Л.", g: "album-solo" },
     { src: "album/solo-23", t: "Рудаков В. Ю.", g: "album-solo" },
     { src: "album/solo-24", t: "Родин Д. М.", g: "album-solo" },
-    { src: "album/solo-25", t: "Красногуб А. А.", g: "album-solo" },
+    { src: "album/solo-25", t: "Красночуб А. А.", g: "album-solo" },
     { src: "album/solo-26", t: "Стародубов А. И.", g: "album-solo" },
     { src: "album/solo-27", t: "Кочеванский И. А.", g: "album-solo" },
     { src: "album/solo-28", t: "Плотко О. Г.", g: "album-solo" },
     { src: "album/solo-29", t: "Ромце Ю. П.", g: "album-solo" },
-    { src: "album/solo-30", t: "Новиков И. В.", g: "album-solo" }
+    { src: "album/solo-30", t: "Новиков И. В.", g: "album-solo" },
+    { src: "album/solo-31", t: "Стрижицкий В. Ю.", g: "album-solo" },
+    { src: "album/solo-32", t: "Ковалёв В. В.", g: "album-solo" },
+    { src: "album/solo-33", t: "Мартынов Н. К.", g: "album-solo" },
+    { src: "album/solo-34", t: "Семенков В. И.", g: "album-solo" },
+    { src: "album/solo-35", t: "Харитонов К. А.", g: "album-solo" },
+    { src: "album/solo-36", t: "Москвин А. П.", g: "album-solo" }
   ].map(p => ({ ...p, src: "img/" + p.src + ".jpg" })),
 
   // Преподаватели: { p: файл портрета, n, y: годы жизни, r: чем занимался при нас, t: подробнее }
